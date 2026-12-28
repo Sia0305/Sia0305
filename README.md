@@ -35,6 +35,12 @@
 - JWT Auth + Role-based access  
 - AI-assisted UI development  
 
+🔹 Frolic – Event Management System
+-Full-stack application using React + Node.js + Express + MongoDB.
+-University event management platform.
+-Admin, Student, Participant and Event Coordinator roles.
+-Event registration, group and winner management.
+
 ---
 
 ## 📞 Connect  
